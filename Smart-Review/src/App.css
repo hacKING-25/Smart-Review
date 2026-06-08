@@ -1,0 +1,128 @@
+/* Reset basic styles and setup a modern font */
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  background-color: #f9f9f9;
+  color: #333;
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+/* Container for the entire application */
+.app-container {
+  background-color: #ffffff;
+  max-width: 500px;
+  width: 100%;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+h2, h3 {
+  color: #111;
+  margin-top: 0;
+}
+
+/* Form layout structure */
+.review-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 30px;
+  padding-bottom: 20px;
+  border-bottom: 2px solid #f0f0f0;
+}
+
+/* Input groups for keeping inputs and error text together */
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+/* Styled Inputs, Numbers, and Textareas */
+.review-form input, 
+.review-form textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  box-sizing: border-box;
+  transition: border-color 0.2s;
+}
+
+.review-form textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+.review-form input:focus, 
+.review-form textarea:focus {
+  outline: none;
+  border-color: #0070f3;
+}
+
+/* Danger styles for custom validation messages */
+.error-text {
+  color: #d32f2f;
+  font-size: 12px;
+  margin: 0;
+  font-weight: 500;
+}
+
+/* Action button style */
+.submit-btn {
+  background-color: #0070f3;
+  color: white;
+  border: none;
+  padding: 12px;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.submit-btn:hover {
+  background-color: #0051cb;
+}
+
+/* Individual review cards inside the loop */
+.review-card {
+  background-color: #f7f9fa;
+  border: 1px solid #eef2f3;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 12px;
+}
+
+.review-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.review-user {
+  font-weight: 600;
+  color: #222;
+}
+
+.review-rating {
+  background-color: #fff3cd;
+  color: #856404;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.review-comment {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #555;
+  word-break: break-word;
+}
